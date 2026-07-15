@@ -1,0 +1,30 @@
+{
+  "version": "0.1.0-alpha",
+  "description": "Local-first work coordination for developers and coding agents",
+  "homepage": "https://github.com/highbyte/wrighty",
+  "license": "MIT",
+  "architecture": {
+    "64bit": {
+      "url": "https://github.com/highbyte/wrighty/releases/download/v0.1.0-alpha/wrighty-0.1.0-alpha-win-x64.zip",
+      "hash": "12173f682e531a10fd0c85e63b0d358a93cc2c4916f326f46149858c7e4504d6"
+    },
+    "arm64": {
+      "url": "https://github.com/highbyte/wrighty/releases/download/v0.1.0-alpha/wrighty-0.1.0-alpha-win-arm64.zip",
+      "hash": "ba72a2cba1f628e94067b05fff3df9c473ac27a6ed0fadf8a693943d65b393ba"
+    }
+  },
+  "bin": "wrighty.exe",
+  "checkver": {
+    "github": "https://github.com/highbyte/wrighty"
+  },
+  "autoupdate": {
+    "architecture": {
+      "64bit": {
+        "url": "https://github.com/highbyte/wrighty/releases/download/v$version/wrighty-$version-win-x64.zip"
+      },
+      "arm64": {
+        "url": "https://github.com/highbyte/wrighty/releases/download/v$version/wrighty-$version-win-arm64.zip"
+      }
+    }
+  }
+}
